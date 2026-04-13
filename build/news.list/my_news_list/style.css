@@ -1,0 +1,9 @@
+/* Ключевой фикс: в билдовом css картинка скрыта до JS */
+.article-item__background img {
+    opacity: 1 !important;
+}
+
+/* Чтобы карточка не была пустой, если картинки нет */
+.article-item {
+    background-color: #f5f5f6;
+}
